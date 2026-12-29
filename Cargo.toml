@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.90"
 description = "OpenCV-style Marr–Hildreth image hashing in Rust with a 576-bit fingerprint."
+keywords = ["marr-hildreth", "opencv", "image-hashing", "image-similarity", "perceptual-hashing"]
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/3esmit/rust-marr-hildreth"
 
